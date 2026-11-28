@@ -38,7 +38,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
   onDeleteSession,
   onRenameSession,
   onOpenSettings,
-  studentName = 'Farhan Ali',
+  studentName = 'Ali Raza',
   studentRole = 'FAST-NUCES · CS Project',
   notesProcessedCount = 0,
   notesTotalLimit = 50,

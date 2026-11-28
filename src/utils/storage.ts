@@ -35,7 +35,7 @@ const ACTIVE_SESSION_KEY = 'notes2quiz_active_session_id_v2';
 const PREFS_STORAGE_KEY = 'notes2quiz_user_preferences_v2';
 
 export const DEFAULT_PREFS: UserPreferences = {
-  studentName: 'Farhan Ali',
+  studentName: 'Ali Raza',
   studentRole: 'FAST-NUCES • CS Project',
   defaultLanguage: 'English',
   isNightMode: true,
@@ -46,7 +46,11 @@ export function getCachedPreferences(): UserPreferences {
   try {
     const raw = localStorage.getItem(PREFS_STORAGE_KEY);
     if (raw) {
-      return { ...DEFAULT_PREFS, ...JSON.parse(raw) };
+      const parsed = JSON.parse(raw);
+      if (parsed.studentName === 'Farhan Ali') {
+        parsed.studentName = 'Ali Raza';
+      }
+      return { ...DEFAULT_PREFS, ...parsed };
     }
   } catch (err) {
     console.error('Failed to load cached preferences:', err);

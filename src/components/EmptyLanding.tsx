@@ -30,7 +30,7 @@ interface EmptyLandingProps {
 }
 
 export const EmptyLanding: React.FC<EmptyLandingProps> = ({
-  studentName = 'Farhan Ali',
+  studentName = 'Ali Raza',
   language,
   onSelectLanguage,
   onSubmitNotes,

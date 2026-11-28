@@ -37,7 +37,7 @@ export const Header: React.FC<HeaderProps> = ({
   onToggleNightMode,
   language,
   onToggleLanguage,
-  studentName = 'Farhan Ali',
+  studentName = 'Ali Raza',
 }) => {
   const [isEditingTitle, setIsEditingTitle] = useState(false);
   const [titleInput, setTitleInput] = useState(sessionTitle);

@@ -36,7 +36,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
   if (!isOpen) return null;
 
   const handleSave = () => {
-    onUpdateStudentName(name.trim() || 'Farhan Ali');
+    onUpdateStudentName(name.trim() || 'Ali Raza');
     onUpdateStudentRole(role.trim() || 'FAST-NUCES · CS Project');
     onUpdateDefaultLanguage(lang);
     onClose();
@@ -97,7 +97,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
               type="text"
               value={name}
               onChange={(e) => setName(e.target.value)}
-              placeholder="Farhan Ali"
+              placeholder="Ali Raza"
               className={`w-full px-3 py-2 rounded-[6px] border outline-none focus:border-[#2D4A3E] ${
                 isNightMode
                   ? 'bg-[#0B0B0C] border-[#EDEDED]/15 text-[#EDEDED]'
